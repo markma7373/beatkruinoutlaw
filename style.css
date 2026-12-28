@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --page-background: hsl(260, 8.82%, 13.33%);
+  --page-background: #000;
   --surface: #202633;
   --text: #e5e9f0;
   --muted-text: #b9c3d5;
@@ -15,31 +15,6 @@ body {
   background: var(--page-background);
   color: var(--text);
   font-family: system-ui, sans-serif;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: url("./img/background.jpg") center 10% / cover no-repeat;
-  opacity: 0.07;
-}
-
-@keyframes background-drift {
-  from { transform: translateY(16px); }
-  to { transform: translateY(-16px); }
-}
-
-@supports (animation-timeline: scroll()) {
-  @media (prefers-reduced-motion: no-preference) {
-    body::before {
-      inset-block: -16px;
-      animation: background-drift auto linear both;
-      animation-timeline: scroll(root block);
-    }
-  }
 }
 
 main {
