@@ -3,9 +3,9 @@ const storageKey = 'beatpariah:solved:v1';
 const starterAnswerIds = [
   'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
 ];
+// Stable sort keeps the English alphabetical order from answers.js within each color.
 answers.sort((first, second) =>
-  colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]) ||
-  first.code.slice(1).localeCompare(second.code.slice(1), 'en', { numeric: true }),
+  colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]),
 );
 
 const form = document.querySelector('#guess-form');
