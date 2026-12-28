@@ -5,6 +5,7 @@ const answers = [
     code: 'W6_6_6',
     hashes: [
       'e1bdc51ab1d1b56f9079c63fbdb9eac41ed7fd4e3dee544cb46ae527c1b874d2',
+      'e5a62ae13021b6916ccfbdb546c17014dd06dab57ab5a304b7443293702e7beb',
     ],
   },
   {
@@ -17,12 +18,14 @@ const answers = [
     code: 'W7_9_5',
     hashes: [
       '20ce866ac3576a46056b2b758b8bb008a1191c33ced1fd42665c934af7fd9913',
+      'f1ff4efea407e69c58832712d22c89137ea5f529c9c673d7a80b3ca234802944',
     ],
   },
   {
     code: 'W8_2_5',
     hashes: [
       '42e0ecf4a2344bb8f1129cb0df66a825a170c5ec544befec92480a826f24795a',
+      '3802d7d45b9254acf8444b11e253113036095913db7bac3662b3f39f7f832bad',
     ],
   },
   {
@@ -128,6 +131,7 @@ const answers = [
     code: 'B7_9_6',
     hashes: [
       'f06337883d30382f0149246586dca80c619abcb79934c3884cb2a08a6d3ee267',
+      'd6499ec476913fa34472b1a35d2a37d34b798f94251adb347e4060147a43ef40',
     ],
   },
   {
@@ -173,6 +177,7 @@ const answers = [
     code: 'R5_2_3_14',
     hashes: [
       '68a3573d3f90b5d48c93228d5b321e14c5d8147cd6fbc47b9ac8e1ee02160c9d',
+      'd896f79bf864e912e02f6b02cb3763a2cd5ddd07f4a699fd1864e4893ad478eb',
     ],
   },
   {
@@ -209,6 +214,7 @@ const answers = [
     code: 'G5_7_3_6',
     hashes: [
       'daa514ebb42de555ee132e57e30fe1696fd5ef6291e9ba25be5b990c7b75d66a',
+      '5cde996c585f6dbe88f372c5ad1e6f8cdd980793dc9c4841626d1dc90d8a5ed4',
     ],
   },
   {
@@ -221,6 +227,7 @@ const answers = [
     code: 'G9_2_3_5',
     hashes: [
       '287b17fa4bfbfa1cbc4964f0c32d6061fa13a952ad415ef87bd5c885d9a010e7',
+      '1c8ba30662146fce20ac19666874d308f5fba0f15a5851ff85aaa9a50455d1da',
     ],
   },
   {
