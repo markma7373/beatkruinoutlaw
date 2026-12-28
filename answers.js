@@ -236,4 +236,10 @@ const answers = [
       '75263a4ab65123472993bc809db100a5c9c4697d85b75c01d8377d3b1c412808',
     ],
   },
+  {
+    code: 'A11_7',
+    hashes: [
+      'd26ebac238e925544d7ec5da97f74f9b5ee119e96a89a4678272d86aa796003f',
+    ],
+  },
 ];
