@@ -331,3 +331,19 @@ button:disabled {
   opacity: 0.6;
   cursor: default;
 }
+
+.info-page figure.deck {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(100% * 6 / 681);
+}
+
+.info-page .deck img {
+  aspect-ratio: 223 / 310;
+}
+
+/* Show only the rightmost card of the original 681 × 310 strip. */
+.info-page .deck .unknown-card {
+  object-fit: cover;
+  object-position: right center;
+}
