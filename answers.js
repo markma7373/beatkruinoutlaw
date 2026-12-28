@@ -2,19 +2,156 @@
 // The first SHA-256 hash identifies the answer in saved progress.
 const answers = [
   {
-    code: 'G8_9',
+    code: 'W6_6_6',
     hashes: [
-      'e162bb1671b87dbbb5014e98702d58fd8f3f0e93872d7b13ee79b104febc41fb',
-      '0d2f8f535446c671abe3e867af0aa5e775ba660a6a130c265cf8593f3ff930db',
-      'a8626a8fc12438f21c3c13d3958c032aeb4b8cd8f7c7ba589cef47edda271dd6',
+      'e1bdc51ab1d1b56f9079c63fbdb9eac41ed7fd4e3dee544cb46ae527c1b874d2',
     ],
   },
   {
-    code: 'U5_11',
+    code: 'W6_7_9',
     hashes: [
-      'f3f1850afb03cc95011d6ab388d6c55a339068e21cb40761576c628cc1b51a97',
-      'd7aed2daf7a96629ba73eaec04eec00ed6cc65d1030ca4dddd0c3279eabc6260',
-      '85981e060db7fdaf5d1a87d9a9a5709834ec9c865c33c7c54a0388819b7eb883',
+      '98595835e719acea4e884b10b7c94e691c3e1858dc91a07686fe7e94b77464cf',
+    ],
+  },
+  {
+    code: 'W5_7',
+    hashes: [
+      'a2fdd4759131892a43db68c86efdfe1ba505b2c47b74e8fcb62fa23f821cea3e',
+    ],
+  },
+  {
+    code: 'W7_9_5',
+    hashes: [
+      '20ce866ac3576a46056b2b758b8bb008a1191c33ced1fd42665c934af7fd9913',
+    ],
+  },
+  {
+    code: 'W8_2_5',
+    hashes: [
+      '42e0ecf4a2344bb8f1129cb0df66a825a170c5ec544befec92480a826f24795a',
+    ],
+  },
+  {
+    code: 'W6_2_3_6',
+    hashes: [
+      '4569a446f5b332c1a29374ce871b8eb67486ef73140d0b5f7e1811fc8dc5225a',
+    ],
+  },
+  {
+    code: 'W6_9',
+    hashes: [
+      'eec6d76259d63e30f15cb55f7b21ca2889bcf6b35a733f5d7ba778aeb55f7bc0',
+    ],
+  },
+  {
+    code: 'W4_2_3_5',
+    hashes: [
+      '5bda42eda27563b0d6893bc4e22981351f0684b36f1450826eba23acb313c078',
+    ],
+  },
+  {
+    code: 'W10_7',
+    hashes: [
+      '8eb826f0d9a6dbaa26ce1eba52bd74b2e1e907f2cbaf7a62ea6c4f64ddc09748',
+    ],
+  },
+  {
+    code: 'W8_10',
+    hashes: [
+      '4d5879cb111dbad43f4375cb6481322adccc8abc249007a344dcbc09e04251ef',
+    ],
+  },
+  {
+    code: 'W7_8_7',
+    uppercaseFirstWord: true,
+    hashes: [
+      '517eedf06ba95ef462940c27d299a56f39fea5574d3566a440d4ff23b26b4ca1',
+    ],
+  },
+  {
+    code: 'U6_9',
+    hashes: [
+      '5e2227e065c1453598eee0041f4d55085125edfb2425a30269906bb41688a52a',
+    ],
+  },
+  {
+    code: 'U4_7',
+    hashes: [
+      '293f0d74280fabfe49e725b297c7f5c2c0f6dc7ee726f42e0644709c38ab80fa',
+    ],
+  },
+  {
+    code: 'U9_6',
+    hashes: [
+      'a50f11350235aaf7fa101cb9aba6356ff99a52c8dcf3d3aba166fe38c9f9d39a',
+    ],
+  },
+  {
+    code: 'U7_10',
+    hashes: [
+      '6ee8532bff1081970735f71ab8035dc07ce6c478e9f6d5a7ae75b42e3f224005',
+    ],
+  },
+  {
+    code: 'U2_8_3_6',
+    hashes: [
+      '41207f70053419d2a0922763a2466ef3ce8334d4a1645b9c8300cde8206866d7',
+    ],
+  },
+  {
+    code: 'U8_8',
+    hashes: [
+      'b6661098f6c1c0d7d812f9493d30f0adcf2072a64b9149b126ae6ece5186dacb',
+    ],
+  },
+  {
+    code: 'U12_10_5',
+    hashes: [
+      'f6edfa1dc13d95089176bf9da32812bc5123f6693edf1dc6f41aedd855893de2',
+    ],
+  },
+  {
+    code: 'U8_6',
+    hashes: [
+      'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
+      '9952eb70942e2e5b4b0acccc0ee603d37f3a280d21395242975af0578e3815ff',
+      '858886c01ac6d5f14ec60118eef77ab72a4714851a7fe88efa1ef63699047fa2',
+    ],
+  },
+  {
+    code: 'B13',
+    hashes: [
+      '0dbf2f09a8333c9e016929377336c34fb1070dffbb9ce313b5aee629aa29e2d3',
+    ],
+  },
+  {
+    code: 'B7_7',
+    hashes: [
+      'cf8a3505088b33a36d8791ec01764604f051b3b539345a2de9c05763ce90939b',
+    ],
+  },
+  {
+    code: 'B7_9_6',
+    hashes: [
+      'f06337883d30382f0149246586dca80c619abcb79934c3884cb2a08a6d3ee267',
+    ],
+  },
+  {
+    code: 'B8_8',
+    hashes: [
+      'ea67cfb269fdd0efe983f0eaf25e374b1ac0f0688955aa64f7c47f0c33bb0050',
+    ],
+  },
+  {
+    code: 'B6_6_3_4',
+    hashes: [
+      '4293ffc287a4d22a9b003f15bcc9f28f08d57880425e8899bd3576c6802bf586',
+    ],
+  },
+  {
+    code: 'B9_8',
+    hashes: [
+      '0bfdbc806668e60924c4f9b8ea3eccbc4cd6182cfb2d77289b01de536c8b5c0c',
     ],
   },
   {
@@ -27,123 +164,57 @@ const answers = [
     ],
   },
   {
-    code: 'U8_6',
+    code: 'R7_10',
     hashes: [
-      'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
-      '9952eb70942e2e5b4b0acccc0ee603d37f3a280d21395242975af0578e3815ff',
-      '858886c01ac6d5f14ec60118eef77ab72a4714851a7fe88efa1ef63699047fa2',
+      '62cc919067108a8374aa56aacc5f47f41f0c1978c49f4a34e6ffa41313e281f5',
     ],
   },
   {
-    code: 'B6_2_6',
+    code: 'R6_7',
     hashes: [
-      '6858c4b838745c7cae8c56f881da38495112cb87a45394d44c134ffd376ccbcd',
-      '809add7f6d9a9f843cf1e287b43301d06d9171810939ba371c61b5154e3d058e',
-      '2172c0c8362bc7264488bbde2675f28721c37ccdacb799bdbe1d340c35000d0a',
+      'f49b0b8656fc335147240f5a464e024abe98bc87bc1a5d40f816625ed512257e',
     ],
   },
   {
-    code: 'G5_2_8',
+    code: 'R4_10_9',
     hashes: [
-      '333e6ec0209c78299533a9bec3d1d559c4c40f71f7f7d7f59371e9b48a0633b6',
-      '127371972d7c479c55be8c74bd203ded7d3dfabf287ed39c64dbd567def4fe98',
-      '4c763f97a061a3bdab66b91c635dd7fb172e9e0ade15f32e54b2c599b441e361',
-      '227e85bcd44bc492e9b8925b5e634d914e93ae9ee057fec8a710635b050826f5',
+      '7b4efb125313d8daf065e46c45bf7c785694bfe412ac1d31943c61a0ce1967db',
     ],
   },
   {
-    code: 'B11_6',
+    code: 'R3_6',
     hashes: [
-      '0024007167affa32146680f36efe96869b8fd3a4e63eec651e6c26de53467c37',
-      'fd45386b03b0bdfd04a11679c73539268a10436f0e584dc1b026f091de6761b9',
-      'c537988626b727950e9b3489fd02501b9bc8f01834d31b37d2624628dcf3762b',
+      '897754a68a7914a9a3497c8e2ee8cc164e5fefa9262f414e0e9e26c3767e7af9',
     ],
   },
   {
-    code: 'R4_4_7_6',
+    code: 'R7_7_8',
     hashes: [
-      '3c784c971d45ef4ff1c79b9d0c4c98e33cfd0b4cdf50ed9341cbb08d93eff1cc',
-      'f2f7f30ac2fd112d7fe547f2419a1994f73a9c6a1c16634fde08a560cf0f9fea',
-      '7b6b213686591cd224d331a40ab440c4946d32ffdc6b56811b835a351df6c0d5',
+      'dd9e7054c5dc199f2aa4c2ff577ff830b222ddf83df80e0109a27a395ade9309',
     ],
   },
   {
-    code: 'W5_7',
+    code: 'G7_8_6',
     hashes: [
-      '7fb47f79b88d77e850864417285a23b293505f3f74ebc043ab46956adb28f5ea',
-      '6d7c06dbdb69ac0b003ffc750b1481832b4ec265dd9495cf636beea0c2601067',
-      'b17db4b690d32e26b88d2117142896a69759f55d362041f287a8bdfd35fb3460',
+      '3714124e228ee8b461d4167d3e981bfb5aac7f345318f4af9e774b4681e4ae9e',
     ],
   },
   {
-    code: 'R9_9',
+    code: 'G5_7_3_6',
     hashes: [
-      'e1615f04ce95f102666ae3734bb137e6e5b3810392b95f4bf20b3be33d96c975',
-      '1acc46acd81b94d9a88cf56fe229dd6392c0b6c6985af879b180a8e45643a3ec',
-      '7fd2ef60a8f6b3635f8954eafa5d888d1b6c5ba8cc3714350bbb872953aa83e8',
+      'daa514ebb42de555ee132e57e30fe1696fd5ef6291e9ba25be5b990c7b75d66a',
     ],
   },
   {
-    code: 'R8',
+    code: 'G9_8',
     hashes: [
-      '2d9662f3da0fe4e8d7f49df571c63e172f25cee8924fd079faf593b8c7c8f1ae',
-      'aba8ade218c1ddbccd9fe9bd4dc878265c2fe2ab67e2494b0e660ebae2ae16a7',
-      '2abdc3bebfafac0b1220da898759e980238de71954d2fbdc6db026a9cb74c9cc',
+      '48d637c6b68edb4b6fb42cc87719c90ca27c567738ac815c777fda3accbd0436',
     ],
   },
   {
-    code: 'U4_5',
+    code: 'Z6_9_12',
     hashes: [
-      '864bf8dc66312d13da907911e2e7702328c8952874b5e350cff35496fca76bac',
-      '6724ca123a46f4c5d344e2a2833a77f4e6cd91600de4d54925c7a8a42e5e4d8b',
-    ],
-  },
-  {
-    code: 'W7_9_8',
-    hashes: [
-      'b01ffd1a415a392a987f0698c449c61fbc3f7f24871e8b6e4441e09cdd1a6901',
-      '34faa9cfb580eeeb2139f4df193ae03a973e9e25024e80ffc19d25126ab7979c',
-      '5e2b5ae6c6659159cca51b9260ce3c220d0416629428a7c287e9635de7688073',
-    ],
-  },
-  {
-    code: 'G9_4',
-    hashes: [
-      'e5a124673a5845d7a4140a1ea4f6f6d1321b1b7001b7a7fe2182878c3d45c0bb',
-      '6e6bacc1ab0180de6e96b7cfef0e81a0a8099e3cb0cf6a04964eeb2913859365',
-      'dfaabe67a20360ea99e0b6b3e8fc2a4eceb214eba913a37bb81af463a8fbc5b3',
-    ],
-  },
-  {
-    code: 'G7_13',
-    hashes: [
-      '3af0125da17fa81f57d2606e9186cfa64075f58a4a2861bcae50d0662ac0455b',
-      '636a1d3c8b6f0d46245310fe1d1289abd153acf392b0eb803dabf62fce10a5c4',
-      '4aab48f0143c534e98b4cdaa96e05d9c8c45a574faaace3577008a0b2711ae07',
-    ],
-  },
-  {
-    code: 'W7_2_10',
-    hashes: [
-      'e75854ff9f8e76252f144f55ed43757c220435a124abfb2d552009390f38866f',
-      '2ba0232075dab5fed1ef7288a223fe1cd6c8748716a942e0464223096c20fef6',
-      '4a1f73f811bfea8a373a0a4f22188b9993e6131eaad20f2e4f62abb80afc79d5',
-    ],
-  },
-  {
-    code: 'B10_7',
-    hashes: [
-      'e0e3aa72cd21a187c11c3030f2c7156d8cea682dcc8e979e64c641a05f53f4b8',
-      '6d902425a16c08a4070ff36de62c78dd6f1fc19d44abfddb2776b8a844533d00',
-      '6ee2557e19aef2e5d076a59080da957e2c64a969f7060ba8bd9ebe8108857249',
-    ],
-  },
-  {
-    code: 'B8_8',
-    hashes: [
-      '2d7f4743118aef87590976ae7eaa9087f48fee5ab93f89fdd0b9cc52d6948eb6',
-      '64fa4c11947a27a9141b6cbfca6b5e664e2c5aa98747d1e70cbbfe2bfbdbc1ec',
-      'bb9b9010711b7c1fdc45ee0663af8732ae4c64fe099af4580ac2318a3282d1ac',
+      '75263a4ab65123472993bc809db100a5c9c4697d85b75c01d8377d3b1c412808',
     ],
   },
 ];

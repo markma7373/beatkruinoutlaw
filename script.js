@@ -166,12 +166,17 @@ const lowercaseTitleWords = new Set(
   'a an the and but or nor as at by for from in of on per to via with'.split(' '),
 );
 
-function formatCardName(name) {
+function formatCardName(name, id) {
   [name] = name.split(' // ', 1);
   if (/\p{L}/u.test(name.replace(/\p{Script=Latin}/gu, ''))) return name;
 
+  const uppercaseFirstWord = answers.find(({ hashes }) => hashes[0] === id)?.uppercaseFirstWord;
   let isFirstWord = true;
   return name.toLowerCase().replace(/\p{L}[\p{L}\p{M}]*(?:['’][\p{L}\p{M}]+)*/gu, (word) => {
+    if (isFirstWord && uppercaseFirstWord) {
+      isFirstWord = false;
+      return word.toUpperCase();
+    }
     const capitalize = isFirstWord || !lowercaseTitleWords.has(word);
     isFirstWord = false;
     return capitalize ? word.replace(/^\p{L}/u, (letter) => letter.toUpperCase()) : word;
@@ -184,7 +189,7 @@ try {
   const saved = JSON.parse(localStorage.getItem(storageKey));
   for (const { id } of rows) {
     if (typeof saved?.[id] === 'string' && saved[id].trim()) {
-      solved.set(id, formatCardName(saved[id]));
+      solved.set(id, formatCardName(saved[id], id));
     }
   }
 } catch {
@@ -447,7 +452,7 @@ form.addEventListener('submit', async (event) => {
     }
 
     const id = answer.hashes[0];
-    const displayName = formatCardName(name);
+    const displayName = formatCardName(name, id);
     const previousName = solved.get(id);
     if (previousName === displayName) {
       feedback.textContent = 'You already found that answer.';
