@@ -35,6 +35,12 @@ const answers = [
     ],
   },
   {
+    code: 'W7_2_7',
+    hashes: [
+      'b0340acad8367932e9e89a35b1a6d9e40ba1f0b61646e6cb2b1aa49602206989',
+    ],
+  },
+  {
     code: 'W6_9',
     hashes: [
       'eec6d76259d63e30f15cb55f7b21ca2889bcf6b35a733f5d7ba778aeb55f7bc0',
@@ -228,6 +234,12 @@ const answers = [
     hashes: [
       '287b17fa4bfbfa1cbc4964f0c32d6061fa13a952ad415ef87bd5c885d9a010e7',
       '1c8ba30662146fce20ac19666874d308f5fba0f15a5851ff85aaa9a50455d1da',
+    ],
+  },
+  {
+    code: 'G3_3_6',
+    hashes: [
+      'f7c91bb081f0391ff3532f7a748415146b40b7c730aaf15e22ba48685498779b',
     ],
   },
   {
