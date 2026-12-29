@@ -60,7 +60,7 @@ button {
   cursor: pointer;
 }
 
-button:enabled:hover {
+button:enabled:hover:not(.flip-button) {
   background: #3b5688;
 }
 
@@ -365,9 +365,12 @@ button:disabled {
 
 .flip-button:enabled:hover,
 .flip-button:focus-visible {
-  background: #343242;
-  color: white;
   opacity: 1;
+}
+
+.card-faces.flipped + .flip-button {
+  background: black;
+  color: white;
 }
 
 @media (max-width: 520px) {
