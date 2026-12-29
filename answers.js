@@ -144,6 +144,24 @@ const answers = [
     ],
   },
   {
+    code: 'Z6_7_6',
+    hashes: [
+      '2b5be8110ed085f02b83630bfd5cd6ad94dfb46ab1cfe9df9d0431a2327b9619',
+    ],
+  },
+  {
+    code: 'Z6_3_8_4',
+    hashes: [
+      'c4a2345178fd3057d59a5b98aa28b695c9acf8e86c280a189f6bdbd286160c88',
+    ],
+  },
+  {
+    code: 'Z4_3_10',
+    hashes: [
+      'b8d4ee76599876c84f37064e79f58a642451709fd67a01fe6f3c078846c165d2',
+    ],
+  },
+  {
     code: 'Z4_5_2_6',
     hashes: [
       '4504345f33b64874b4385ea17adab5fc4286398e1d1a0d9cb4f31796433aca77',
