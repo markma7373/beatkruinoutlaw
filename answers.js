@@ -35,6 +35,18 @@ const answers = [
     ],
   },
   {
+    code: 'B10_4',
+    hashes: [
+      '7fc3585102a55c99c8d92c32bc90163c0e93f7ffb233ba9c78e12c9ca8cc8fc4',
+    ],
+  },
+  {
+    code: 'R7_3_7',
+    hashes: [
+      'e9b431a58e82c81a26907223ffde02f7a971c55f8da91055abed647881c9bd0b',
+    ],
+  },
+  {
     code: 'Z8_3_8',
     hashes: [
       '4e37672a91ca17fca9f3705fd3a0e7ea470921611e5254ac7cbdae17e0eff733',
