@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rules | Beat Kruin Outlaw</title>
-  <link rel="stylesheet" href="./style.css?v=flip-2">
+  <link rel="stylesheet" href="./style.css?v=flip-3">
 </head>
 <body>
   <main class="info-page">
@@ -43,12 +43,19 @@
     const faces = document.querySelector('.card-faces');
     const [front, back] = faces.children;
     const flip = document.querySelector('.flip-button');
-    flip.addEventListener('click', () => {
-      const reversed = faces.classList.toggle('flipped');
+    function showFace(reversed) {
+      faces.classList.toggle('flipped', reversed);
+      // Restore the initial appearance even if a touch leaves :hover active.
+      flip.style.backgroundColor = reversed ? 'black' : 'white';
+      flip.style.color = reversed ? 'white' : 'black';
+      flip.style.opacity = reversed ? '1' : '0.6';
       front.setAttribute('aria-hidden', String(reversed));
       back.setAttribute('aria-hidden', String(!reversed));
       flip.setAttribute('aria-label', 'Flip to ' + (reversed ? front.alt : back.alt));
-    });
+    }
+
+    showFace(false);
+    flip.addEventListener('click', () => showFace(!faces.classList.contains('flipped')));
     flip.hidden = false;
   </script>
 </body>

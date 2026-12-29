@@ -355,23 +355,10 @@ button:disabled {
   padding: 0;
   border: 2px solid white;
   border-radius: 50%;
-  color: black;
-  background: white;
-  opacity: 0.6;
-  transition: color 0.2s linear, background-color 0.2s linear, opacity 0.05s linear;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .flip-button svg { display: block; margin: auto; }
-
-.flip-button:enabled:hover,
-.flip-button:focus-visible {
-  opacity: 1;
-}
-
-.card-faces.flipped + .flip-button {
-  background: black;
-  color: white;
-}
 
 @media (max-width: 520px) {
   .flip-button { left: min(84%, 100% - 17px); transform: translate(-50%, -50%) scale(0.75); }
@@ -379,5 +366,5 @@ button:disabled {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card-faces, .flip-button { transition: none; }
+  .card-faces { transition: none; }
 }
