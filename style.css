@@ -322,3 +322,59 @@ button:disabled {
   object-fit: cover;
   object-position: right center;
 }
+
+.flip-card {
+  position: relative;
+  perspective: 2000px;
+  min-width: 0;
+}
+
+.card-faces {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease;
+}
+
+.card-faces img {
+  grid-area: 1 / 1;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.card-faces img:last-child { transform: rotateY(180deg); }
+.card-faces.flipped { transform: rotateY(-180deg); }
+
+.flip-button {
+  position: absolute;
+  top: 32.5%;
+  left: min(84%, 100% - 22px);
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: black;
+  background: white;
+  opacity: 0.6;
+  transition: color 0.2s linear, background-color 0.2s linear, opacity 0.05s linear;
+}
+
+.flip-button svg { display: block; margin: auto; }
+
+.flip-button:enabled:hover,
+.flip-button:focus-visible {
+  background: #343242;
+  color: white;
+  opacity: 1;
+}
+
+@media (max-width: 520px) {
+  .flip-button { left: min(84%, 100% - 17px); transform: translate(-50%, -50%) scale(0.75); }
+  .flip-button::after { content: ""; position: absolute; inset: -10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-faces, .flip-button { transition: none; }
+}

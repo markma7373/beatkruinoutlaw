@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rules | Beat Kruin Outlaw</title>
-  <link rel="stylesheet" href="./style.css?v=black-1">
+  <link rel="stylesheet" href="./style.css?v=flip-1">
 </head>
 <body>
   <main class="info-page">
@@ -18,7 +18,18 @@
     <p>Your opponent plays Black Lotus, Kruin Outlaw, and Pyrokinesis.</p>
     <figure class="deck">
       <img src="./img/1_Black_Lotus.png" width="672" height="936" alt="Black Lotus">
-      <img src="./img/1_Kruin_Outlaw.png" width="672" height="936" alt="Kruin Outlaw">
+      <div class="flip-card">
+        <div class="card-faces">
+          <img src="./img/1_Kruin_Outlaw.png" width="672" height="936" alt="Kruin Outlaw">
+          <img src="./img/terror-of-kruin-pass.png" width="672" height="936" alt="Terror of Kruin Pass" aria-hidden="true">
+        </div>
+        <button type="button" class="flip-button" aria-label="Flip to Terror of Kruin Pass" hidden>
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
+            <path id="flip-arrow" d="M1 18C0 11 7 6 17 5V0l8 7.5L17 15v-5C8 10 2 14 1 18Z"/>
+            <use href="#flip-arrow" transform="rotate(180 16 16)"/>
+          </svg>
+        </button>
+      </div>
       <img src="./img/2_Pyrokinesis.png" width="672" height="936" alt="Pyrokinesis">
     </figure>
     <p>You have Black Lotus and Lotus Petal. Choose a third card that wins both on the play and on the draw for a 6–0 (WW) result.</p>
@@ -28,5 +39,17 @@
       <img class="unknown-card" src="./img/ans.png" width="223" height="310" alt="Unknown third card">
     </figure>
   </main>
+  <script>
+    const faces = document.querySelector('.card-faces');
+    const [front, back] = faces.children;
+    const flip = document.querySelector('.flip-button');
+    flip.addEventListener('click', () => {
+      const reversed = faces.classList.toggle('flipped');
+      front.setAttribute('aria-hidden', String(reversed));
+      back.setAttribute('aria-hidden', String(!reversed));
+      flip.setAttribute('aria-label', 'Flip to ' + (reversed ? front.alt : back.alt));
+    });
+    flip.hidden = false;
+  </script>
 </body>
 </html>
