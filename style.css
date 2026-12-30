@@ -58,31 +58,17 @@ a {
 }
 
 .game-header .page-nav {
-  width: 100%;
+  max-width: 100%;
   font-size: max(1rem, 3.5cqi);
   text-underline-offset: 0.15em;
 }
 
-@font-face {
-  font-family: "Challenge Open Sans";
-  src: url("./fonts/open-sans-extrabold-hint.woff") format("woff");
-  font-style: normal;
-  font-weight: 800;
-  font-display: swap;
-}
-
 .rules-group {
-  width: 100%;
+  max-width: 100%;
 }
 
 .rules-hint {
   display: block;
-  font-family: "Challenge Open Sans", "Arial Black", sans-serif;
-  font-weight: 800;
-  /* Reserve the expanded width inside the text column. */
-  width: calc(100% / 1.06);
-  transform: scaleX(1.06);
-  transform-origin: left center;
   margin-top: 0.4cqi;
   font-size: max(0.825rem, 2.97cqi);
   color: #ff0000;
