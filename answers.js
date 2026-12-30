@@ -9,6 +9,12 @@ const answers = [
     ],
   },
   {
+    code: 'W8_2_3_9',
+    hashes: [
+      '0f04e02ff9c555767ff8978b70f02a11e461b2419c16a113644c756c470e018f',
+    ],
+  },
+  {
     code: 'W9_10',
     hashes: [
       'e7c4aab390806106f4ed64e27682144a544e71f88fe03dc6b880f39c1f0d023b',
@@ -182,6 +188,12 @@ const answers = [
     ],
   },
   {
+    code: 'G7_7',
+    hashes: [
+      '91701b2d6c4463748186c615b68adb3f00faf754c9dd9dec6f5e7e2e1e5235e4',
+    ],
+  },
+  {
     code: 'G3_5_4',
     hashes: [
       'd43bfc8b5f61cca4a3f089b6084c87a76c38b8e418fc86251f685d354878f098',
@@ -258,6 +270,18 @@ const answers = [
     code: 'Z6_4_4',
     hashes: [
       '25c83df120318e98cb7d20e36b3141088a95a34a13d111fde3275d57cb6a00a2',
+    ],
+  },
+  {
+    code: 'A3_6_6',
+    hashes: [
+      'c194644eff1785dff9aea0d815b6c521f97c03a0a9bf3209ae4273150bee534e',
+    ],
+  },
+  {
+    code: 'A4_8',
+    hashes: [
+      '1ccd263a59c7acce8e0d401af5f4b7be382222d974de7a312679c7da810a79f5',
     ],
   },
   {
