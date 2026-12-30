@@ -1,7 +1,7 @@
 # Beat Kruin Outlaw
 
 Beat Kruin Outlaw is a Magic: The Gathering Three Card Blind (3CB) puzzle.
-Your opponent plays Black Lotus, Kruin Outlaw, and Pyrokinesis.
+Your opponent plays Black Lotus, Kruin Outlaw, and Fury.
 You have Black Lotus and Lotus Petal. Choose a third card that wins both
 on the play and on the draw for a 6–0 (WW) result.
 

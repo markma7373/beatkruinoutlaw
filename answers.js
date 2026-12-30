@@ -89,6 +89,12 @@ const answers = [
     ],
   },
   {
+    code: 'B5_7b',
+    hashes: [
+      'a27985dc7a8096d42c56681441fdbd41ecddcb941a28e0d5194578ae77092079',
+    ],
+  },
+  {
     code: 'B8_2_5',
     hashes: [
       '0a34849db32ecd1da4eed749d13b5459c4f7189cee05f9ac79efb2d01822faac',
@@ -159,6 +165,18 @@ const answers = [
     hashes: [
       '8bb274aab3388d43e51e06a2b63f15c8fde347c4d3340f9504f5f946e74500af',
       '7682476ecf1420cedde735ede506cac8a3a21a8d24054cefb6ec7624103b5dae',
+    ],
+  },
+  {
+    code: 'G3_5_4',
+    hashes: [
+      'd43bfc8b5f61cca4a3f089b6084c87a76c38b8e418fc86251f685d354878f098',
+    ],
+  },
+  {
+    code: 'G3_10_8_4',
+    hashes: [
+      'd5174930b29447df3c18453fef07511f0820c6146fe7d2701b50e83ac78ddda6',
     ],
   },
   {
