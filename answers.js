@@ -2,18 +2,6 @@
 // The first SHA-256 hash identifies the answer in saved progress.
 const answers = [
   {
-    code: 'W6_7_9',
-    hashes: [
-      '98595835e719acea4e884b10b7c94e691c3e1858dc91a07686fe7e94b77464cf',
-    ],
-  },
-  {
-    code: 'W6_2_3_6',
-    hashes: [
-      '4569a446f5b332c1a29374ce871b8eb67486ef73140d0b5f7e1811fc8dc5225a',
-    ],
-  },
-  {
     code: 'W9_10',
     hashes: [
       'e7c4aab390806106f4ed64e27682144a544e71f88fe03dc6b880f39c1f0d023b',
@@ -62,12 +50,6 @@ const answers = [
       'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
       '9952eb70942e2e5b4b0acccc0ee603d37f3a280d21395242975af0578e3815ff',
       '858886c01ac6d5f14ec60118eef77ab72a4714851a7fe88efa1ef63699047fa2',
-    ],
-  },
-  {
-    code: 'U3_9_4_7',
-    hashes: [
-      'c950d107eb6bc045e4ddf57661874af963bba9f3088612d16a366708e7e2622b',
     ],
   },
   {
@@ -180,12 +162,6 @@ const answers = [
     ],
   },
   {
-    code: 'Z5_8',
-    hashes: [
-      'bbba5b2edbf0721089a4672af30ddcade3e3167ecd13b0892e894dbe5252082b',
-    ],
-  },
-  {
     code: 'Z6_4',
     hashes: [
       '615a873a831044c65c65813e69ebeeced334c7eb6432f88b4f5b8d24054caff4',
@@ -208,18 +184,6 @@ const answers = [
     code: 'Z8_3_8',
     hashes: [
       '4e37672a91ca17fca9f3705fd3a0e7ea470921611e5254ac7cbdae17e0eff733',
-    ],
-  },
-  {
-    code: 'Z6_7_6',
-    hashes: [
-      '2b5be8110ed085f02b83630bfd5cd6ad94dfb46ab1cfe9df9d0431a2327b9619',
-    ],
-  },
-  {
-    code: 'Z6_3_8_4',
-    hashes: [
-      'c4a2345178fd3057d59a5b98aa28b695c9acf8e86c280a189f6bdbd286160c88',
     ],
   },
   {
