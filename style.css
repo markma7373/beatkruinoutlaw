@@ -31,7 +31,7 @@ a {
 .game-header {
   container-type: inline-size;
   display: grid;
-  grid-template-columns: 1fr 48%;
+  grid-template-columns: minmax(0, 1fr) 48%;
   align-items: center;
   gap: 2%;
 }
@@ -50,16 +50,29 @@ a {
   align-self: stretch;
 }
 
-/* Split spare height above the title and before the progress line. */
+/* Keep the heading and Rules aligned with their original positions. */
 .game-summary h1 {
-  margin: auto 0 0;
+  margin: 4.15cqi 0 0;
   font-size: max(1.1rem, 5cqi);
   font-weight: 500;
 }
 
 .game-header .page-nav {
+  max-width: 100%;
   font-size: max(1rem, 3.5cqi);
   text-underline-offset: 0.15em;
+}
+
+.rules-group {
+  max-width: 100%;
+}
+
+.rules-hint {
+  display: block;
+  margin-top: 0.4cqi;
+  font-size: max(0.75rem, 2.7cqi);
+  color: var(--answer-red);
+  overflow-wrap: anywhere;
 }
 
 .rules-link {
@@ -141,8 +154,21 @@ button:enabled:hover:not(.flip-button) {
 }
 
 @container (max-width: 30rem) {
-  .game-summary #progress {
-    padding-block-start: 0.5rem;
+  .game-summary h1 {
+    margin-top: 0;
+  }
+
+  .game-summary,
+  .game-header .page-nav {
+    gap: 2.5cqi;
+  }
+
+  .game-header .page-nav {
+    flex-grow: 1;
+  }
+
+  .rules-group {
+    margin-bottom: auto;
   }
 }
 
