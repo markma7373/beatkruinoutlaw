@@ -46,8 +46,13 @@ a {
   line-height: 1.25;
 }
 
+.game-summary {
+  align-self: stretch;
+}
+
+/* Split spare height above the title and before the progress line. */
 .game-summary h1 {
-  margin: 0;
+  margin: auto 0 0;
   font-size: max(1.1rem, 5cqi);
   font-weight: 500;
 }
@@ -63,6 +68,12 @@ a {
 }
 
 .portrait {
+  align-self: end;
+  position: relative;
+  /* Leave one third of the label line and its two 0.5rem gaps above the controls. */
+  top: calc((1lh + 1rem) * 2 / 3);
+  z-index: 2;
+  pointer-events: none;
   box-sizing: border-box;
   width: 100%;
   height: auto;
@@ -123,10 +134,16 @@ button:enabled:hover:not(.flip-button) {
 }
 
 #progress {
-  margin: 0;
+  margin: auto 0 0;
   font-size: max(1rem, 3.75cqi);
   font-weight: 700;
   color: var(--muted-text);
+}
+
+@container (max-width: 30rem) {
+  .game-summary #progress {
+    padding-block-start: 0.5rem;
+  }
 }
 
 #share-dialog {
