@@ -70,8 +70,8 @@ a {
 .rules-hint {
   display: block;
   margin-top: 0.4cqi;
-  font-size: max(0.75rem, 2.7cqi);
-  color: var(--answer-red);
+  font-size: max(0.825rem, 2.97cqi);
+  color: #ff0000;
   overflow-wrap: anywhere;
 }
 
