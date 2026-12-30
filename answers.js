@@ -53,6 +53,12 @@ const answers = [
     ],
   },
   {
+    code: 'B8_5',
+    hashes: [
+      '2125b502aeb613ea6a92ec1f074a09383febf88d57c9b55a11a2beb20a17cc28',
+    ],
+  },
+  {
     code: 'B9_8',
     hashes: [
       '76dd2766ddf35bfa2a45cf6040dfcea7910d896c1efe2dcdcefffe988dbbeea6',
