@@ -1,5 +1,5 @@
 const colorOrder = 'CWUBRGZAL';
-const storageKey = 'beatwhitecontrol_v2:solved';
+const storageKey = 'beatkruinoutlaw:solved';
 const starterAnswerIds = [
   'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
 ];
@@ -186,11 +186,16 @@ function formatCardName(name, id) {
 const solved = new Map();
 
 try {
-  const saved = JSON.parse(localStorage.getItem(storageKey));
+  const current = localStorage.getItem(storageKey);
+  // Import only current puzzle entries once from the previous project name.
+  const saved = JSON.parse(current ?? localStorage.getItem('beatwhitecontrol_v2:solved'));
   for (const { id } of rows) {
     if (typeof saved?.[id] === 'string' && saved[id].trim()) {
       solved.set(id, formatCardName(saved[id], id));
     }
+  }
+  if (current === null) {
+    localStorage.setItem(storageKey, JSON.stringify(Object.fromEntries(solved)));
   }
 } catch {
   // The puzzle is playable when saved progress is unavailable.
@@ -404,7 +409,8 @@ resetProgress.addEventListener('click', () => {
   if (!window.confirm('Reset your progress? All solved answers will be cleared.')) return;
 
   try {
-    localStorage.removeItem(storageKey);
+    // Keep an empty record so a reset never reimports the previous progress.
+    localStorage.setItem(storageKey, '{}');
   } catch {
     feedback.textContent = 'Unable to reset saved progress.';
     return;

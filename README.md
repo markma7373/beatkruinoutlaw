@@ -1,17 +1,21 @@
-# Beat Nacatl Pariah
+# Beat Kruin Outlaw
 
-Beat Nacatl Pariah is a Magic: The Gathering Three Card Blind (3CB) puzzle.
-Build a deck with two copies of Lotus Petal and a third card of your choice.
-Your deck must beat two copies of Lotus Petal and Ajani, Nacatl Pariah
-both on the play and on the draw for a 6–0 (WW) result.
-[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatpariah/)
+Beat Kruin Outlaw is a Magic: The Gathering Three Card Blind (3CB) puzzle.
+Your opponent plays Black Lotus, Kruin Outlaw, and Pyrokinesis.
+You have Black Lotus and Lotus Petal. Choose a third card that wins both
+on the play and on the draw for a 6–0 (WW) result.
+
+[Play Beat Kruin Outlaw](https://markma7373.github.io/beatkruinoutlaw/)
 
 ## How to play
 
 Enter a card name and press **Check**, or select a Scryfall suggestion to check
-it immediately. Each answer accepts its English name and any Traditional Chinese
-or Japanese names included in the puzzle. Your browser saves solved answers in
-local storage. Use **Reset progress** to start over.
+it immediately. For double-faced cards, you can enter the front name or the
+full name shown in the suggestions. Only the front name appears in the table.
+
+Your browser saves solved answers in local storage under `beatkruinoutlaw:solved`.
+On first use, the game imports matching answers from its previous storage key.
+Use **Reset progress** to clear this puzzle’s progress.
 
 The [Rules](rule.html) show the two decks. The [Notes](note.html) explain the
 answer hints and how progress is saved.
