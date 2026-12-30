@@ -6,6 +6,7 @@
   --muted-text: #b9c3d5;
   --divider: #424b5d;
   --control-border: #77849a;
+  --answer-red: #ff929b;
   --focus: #9ccaff;
 }
 
@@ -27,11 +28,46 @@ a {
   color: var(--focus);
 }
 
-.page-nav {
+.game-header {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: 1fr 48%;
+  align-items: center;
+  gap: 2%;
+}
+
+.game-summary,
+.game-header .page-nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  margin-block-end: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  text-wrap: balance;
+  gap: clamp(0.5rem, 3.6cqi, 1.5rem);
+  line-height: 1.25;
+}
+
+.game-summary h1 {
+  margin: 0;
+  font-size: max(1.1rem, 5cqi);
+  font-weight: 500;
+}
+
+.game-header .page-nav {
+  font-size: max(1rem, 3.5cqi);
+  text-underline-offset: 0.15em;
+}
+
+.rules-link {
+  font-size: max(1.2rem, 4.5cqi);
+  font-weight: 700;
+}
+
+.portrait {
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border: max(3px, 1cqi) solid var(--answer-red);
 }
 
 .info-page {
@@ -87,7 +123,9 @@ button:enabled:hover:not(.flip-button) {
 }
 
 #progress {
-  margin: 0 0 0.5rem;
+  margin: 0;
+  font-size: max(1rem, 3.75cqi);
+  font-weight: 700;
   color: var(--muted-text);
 }
 
@@ -279,7 +317,7 @@ td {
 }
 
 #answers [data-card-color="R"] {
-  color: #ff929b;
+  color: var(--answer-red);
 }
 
 #answers [data-card-color="G"] {

@@ -4,20 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Beat Kruin Outlaw</title>
-  <link rel="stylesheet" href="./style.css?v=black-1">
+  <link rel="stylesheet" href="./style.css?v=portrait-1">
   <script src="./answers.js?v=kruin-36" defer></script>
   <script src="./script.js?v=isolated-progress" defer></script>
 </head>
 <body>
   <main>
-    <h1>Beat Kruin Outlaw</h1>
-    <nav class="page-nav" aria-label="Game information">
-      <a href="./rule.html?v=flip-3">Rules</a>
-      <a href="./note.html">Notes</a>
-      <a href="./others.html">Others</a>
-    </nav>
+    <header class="game-header">
+      <div class="game-summary">
+        <h1>Beat Kruin Outlaw</h1>
+        <nav class="page-nav" aria-label="Game information">
+          <a class="rules-link" href="./rule.html?v=flip-3">Rules</a>
+          <a href="./note.html">Notes</a>
+          <a href="./others.html">Others</a>
+        </nav>
+        <p id="progress" role="status"></p>
+      </div>
+      <img class="portrait" src="./Kruin_Outlaw_Profile.png" width="256" height="256" alt="">
+    </header>
     <section class="guess-panel" aria-label="Submit an answer">
-      <p id="progress" role="status">The new puzzle is coming soon.</p>
       <form id="guess-form" hidden>
         <label for="guess">Card name</label>
         <div class="guess-controls">
