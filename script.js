@@ -3,10 +3,25 @@ const storageKey = 'beatkruinoutlaw:solved';
 const starterAnswerIds = [
   'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14', // Thassa's Oracle
 ];
-// Stable sort keeps the English alphabetical order from answers.js within each color.
-answers.sort((first, second) =>
-  colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]),
-);
+
+function getWordLengths(code) {
+  return code.match(/\d+/g).map(Number);
+}
+
+function compareAnswers(first, second) {
+  const category = colorOrder.indexOf(first.code[0]) - colorOrder.indexOf(second.code[0]);
+  if (category) return category;
+
+  const a = getWordLengths(first.code);
+  const b = getWordLengths(second.code);
+  for (let i = 0; i < Math.min(a.length, b.length); i++) {
+    if (a[i] !== b[i]) return a[i] - b[i];
+  }
+  // A shorter prefix comes first. Equal hints keep their original order.
+  return a.length - b.length;
+}
+
+answers.sort(compareAnswers);
 
 const form = document.querySelector('#guess-form');
 const guess = document.querySelector('#guess');
@@ -157,8 +172,8 @@ const rows = answers.map(({ code, hashes }) => {
   status.setAttribute('role', 'img');
   row.insertCell().append(status);
   const name = row.insertCell();
-  const wordLengths = code.match(/\d+/g);
-  const mask = wordLengths.map((length) => '*'.repeat(Number(length))).join(' ');
+  const wordLengths = getWordLengths(code);
+  const mask = wordLengths.map((length) => '*'.repeat(length)).join(' ');
   return { id: hashes[0], row, status, name, mask, revealFrame: null };
 });
 

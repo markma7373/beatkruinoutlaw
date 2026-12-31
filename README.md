@@ -34,9 +34,10 @@ Each entry in [answers.js](answers.js) contains a `code` and a `hashes` array.
   store its SHA-256 digest as lowercase hexadecimal. Keep the English name’s
   hash first because saved progress uses it as the answer’s identifier.
 
-Keep each color group in [answers.js](answers.js) in alphabetical order by
-English card name (A–Z, ignoring case and punctuation). Insert new entries in
-their alphabetical position before publishing. Keep plaintext names out of the file.
-The game groups entries in `CWUBRGZAL` order and preserves their order within
-each group for both the answer table and shared progress. Answer checking runs
+Keep plaintext names out of [answers.js](answers.js). The answer table and
+shared progress use the same automatic ordering. Categories follow `CWUBRGZAL`.
+Within each category, compare word lengths numerically from left to right.
+If one sequence is a prefix of another, the shorter sequence comes first.
+Identical length sequences keep their source order, ignoring suffixes such as
+`b`. Answer checking runs
 in the browser against the public hashes.
